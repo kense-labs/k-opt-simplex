@@ -15,5 +15,10 @@ fn main() {
     let bad = opt_simplex::optimize_linear(3.0, 2.0, a1[..], a2[..], b_bad[..], 10.0);
     assert(!bad.ok && bad.rc == 2);
     assert(opt_simplex::simplex_diagnostic(bad.rc) == "infeasible linear program");
+
+    let b1 = opt_simplex::optimize_linear(3.0, 2.0, a1[..], a2[..], b[..], 0.0);
+    assert(!b1.ok && b1.rc == 1);
+    assert(opt_simplex::simplex_diagnostic(0) == "ok");
+    assert(opt_simplex::simplex_diagnostic(1) == "invalid constraint count");
     print("E2E OK");
 }
