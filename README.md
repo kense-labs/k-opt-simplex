@@ -1,6 +1,6 @@
 # k-opt-simplex
 
-K1663 · 线性规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1663 · 线性规划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 二维标准线性规划求解器（max c1*x1 + c2*x2, s.t. a_i1*x1 + a_i2*x2 <= b_i, x>=0），准确识别不可行问题与无界问题。
 
@@ -11,7 +11,7 @@ K1663 · 线性规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_simplex;`：
 
 ```sh
-k add kense-labs/k-opt-simplex --version "^0.1.0"
+k add kense-labs/k-opt-simplex --version "^0.1.1"
 k lock
 k audit
 ```
