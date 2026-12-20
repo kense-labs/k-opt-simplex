@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_simplex_core;
 
 import std;
 

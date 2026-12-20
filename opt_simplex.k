@@ -2,7 +2,7 @@ namespace opt_simplex;
 
 import std;
 import math;
-import .internal.core;
+import .internal.opt_simplex_core;
 
 struct LpSolution {
     ok:        bool = false,
@@ -45,7 +45,7 @@ fn optimize_linear(c1: f64, c2: f64, a1: const f64[:], a2: const f64[:], b: cons
             if abs(det) > 1.0e-12 {
                 let x = (cb[i] * ca2[j] - ca2[i] * cb[j]) / det;
                 let y = (ca1[i] * cb[j] - cb[i] * ca1[j]) / det;
-                if core::is_feasible(x, y, ca1[..], ca2[..], cb[..], total) {
+                if opt_simplex_core::is_feasible(x, y, ca1[..], ca2[..], cb[..], total) {
                     let obj = c1 * x + c2 * y;
                     if !any_feasible || obj > best_obj {
                         any_feasible = true;
